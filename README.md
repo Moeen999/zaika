@@ -85,25 +85,7 @@ cd server && npm run dev
 cd client && npm run dev
 ```
 
-Open **http://localhost:5173**.
 
-> **No Atlas link yet?** Leave `MONGODB_URI` empty: the server starts an in-memory
-> MongoDB and seeds it automatically, so the app still runs offline. Data resets on
-> every restart, and the first start downloads a ~600 MB MongoDB binary once.
-
-**Demo accounts**
-
-| Role     | Email          | Password       |
-| -------- | -------------- | -------------- |
-| Admin    | admin@zaika.pk | Admin@123      |
-| Customer | ali@zaika.pk   | Customer@123   |
-
-**Production build** — Express serves the built app from one port:
-
-```bash
-cd client && npm run build
-cd ../server && npm start      # → http://localhost:5000
-```
 
 ## API reference
 
