@@ -1,6 +1,6 @@
-# Zaika — Online Food Ordering System (WD-46)
+# Zaika — Online Food Ordering System 
 
-Final project for **Web Development (CS/IT/SE)** — full-stack track, topic **WD-46**.
+Final project for **Web Development (CS/IT/SE)** — full-stack track, topic .
 A restaurant ordering web app with customer and admin portals: browse the menu, build a
 cart, check out, track the order live — and manage menu items and incoming orders.
 
