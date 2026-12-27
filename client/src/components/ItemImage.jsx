@@ -25,6 +25,7 @@ export default function ItemImage({ item, className = '' }) {
       src={item.image}
       alt={item.name}
       loading="lazy"
+      decoding="async"
       onError={() => setFailed(true)}
       className={`${className} object-cover`}
     />

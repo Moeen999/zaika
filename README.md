@@ -117,4 +117,5 @@ item; statuses `pending → confirmed → preparing → out_for_delivery → del
 ## Notes
 
 - Payment is **cash on delivery only** — no card details are ever collected.
-- Food photos are free-to-use Unsplash images stored locally in `client/public/img/`.
+- Food photos are free-to-use images from Unsplash and Pexels, stored locally in
+  `client/public/img/` as compressed WebP files (about 50% smaller than the originals).
