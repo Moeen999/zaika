@@ -26,7 +26,7 @@ const menuItemSchema = new mongoose.Schema(
       required: [true, 'Price is required'],
       min: [1, 'Price must be at least Rs 1'],
     },
-    // Path (/img/menu/burger.jpg) or full URL. Empty → client renders the emoji tile.
+    // Path (/img/menu/burger.webp) or full URL. Empty → client renders an icon tile.
     image: { type: String, default: '' },
     // Fallback visual used when no photo is available
     emoji: { type: String, default: '🍽️' },

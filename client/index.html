@@ -9,6 +9,8 @@
     />
     <meta name="theme-color" content="#ea580c" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- Hero image is the largest element on first paint, so the browser starts fetching it early -->
+    <link rel="preload" as="image" href="/img/hero.webp" fetchpriority="high" />
     <!-- Fonts: Baloo 2 (display) + Plus Jakarta Sans (body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />

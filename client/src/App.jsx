@@ -1,3 +1,4 @@
+import { lazy } from 'react';
 import { Routes, Route } from 'react-router-dom';
 
 import Layout from './components/Layout.jsx';
@@ -14,9 +15,10 @@ import Register from './pages/Register.jsx';
 import NotFound from './pages/NotFound.jsx';
 
 import AdminLayout from './pages/admin/AdminLayout.jsx';
-import Dashboard from './pages/admin/Dashboard.jsx';
-import MenuManager from './pages/admin/MenuManager.jsx';
-import OrdersManager from './pages/admin/OrdersManager.jsx';
+// Admin screens load on demand, so customers never download that code
+const Dashboard = lazy(() => import('./pages/admin/Dashboard.jsx'));
+const MenuManager = lazy(() => import('./pages/admin/MenuManager.jsx'));
+const OrdersManager = lazy(() => import('./pages/admin/OrdersManager.jsx'));
 
 export default function App() {
   return (

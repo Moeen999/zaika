@@ -225,7 +225,7 @@ export default function MenuManager() {
             </div>
             <div>
               <label htmlFor="mi-image" className="label">Image URL <span className="font-normal text-ink-400">(optional)</span></label>
-              <input id="mi-image" className="input" placeholder="/img/menu/my-item.jpg or https://…" value={form.image} onChange={(e) => setForm((f) => ({ ...f, image: e.target.value }))} />
+              <input id="mi-image" className="input" placeholder="/img/menu/my-item.webp or https://…" value={form.image} onChange={(e) => setForm((f) => ({ ...f, image: e.target.value }))} />
               <p className="mt-1 text-xs text-ink-400">Leave empty to show the emoji tile.</p>
             </div>
           </div>

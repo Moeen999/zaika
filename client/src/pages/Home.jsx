@@ -70,7 +70,10 @@ export default function Home() {
 
           <div className="relative mx-auto w-full max-w-md lg:max-w-none">
             <img
-              src="/img/hero.jpg"
+              src="/img/hero.webp"
+              width={1200}
+              height={900}
+              fetchPriority="high"
               alt="A table full of freshly prepared Zaika dishes"
               className="aspect-[4/3] w-full rounded-3xl object-cover shadow-xl"
             />

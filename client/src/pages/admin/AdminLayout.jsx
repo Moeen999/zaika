@@ -1,8 +1,10 @@
 import { Link, NavLink, Outlet } from 'react-router-dom';
 
+import { Suspense } from 'react';
 import { ArrowLeft, LayoutDashboard, LogOut, Receipt, UtensilsCrossed } from 'lucide-react';
 
 import Logo from '../../components/Logo.jsx';
+import Spinner from '../../components/Spinner.jsx';
 import { useAuth } from '../../context/AuthContext.jsx';
 
 const itemClass = ({ isActive }) =>
@@ -65,7 +67,9 @@ export default function AdminLayout() {
 
       {/* min-w-0 lets this flex child shrink below the tables' width so wide tables scroll inside their cards */}
       <main className="min-w-0 flex-1 px-4 pt-16 pb-12 sm:px-6 md:ml-60 md:pt-8">
-        <Outlet />
+        <Suspense fallback={<Spinner />}>
+          <Outlet />
+        </Suspense>
       </main>
     </div>
   );
